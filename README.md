@@ -6,22 +6,23 @@ I build tools that check whether AI systems and code can be trusted.
 
 [Portfolio](https://medinafdzz.is-a.dev/) · [CV](https://medinafdzz.is-a.dev/CV.pdf) · [LinkedIn](https://www.linkedin.com/in/ajmedinaf/) · [Email](mailto:amedinaf.it@gmail.com)
 
-## Projects
+## Experience
 
-**[CodeGuardian](https://github.com/ajmedinaf/CodeGuardian)** · Python\
-Security review with deterministic rules and optional AI. You approve every patch.
+**Software Engineer** · Indra, Air Traffic Management · *Aug 2026 – Present*\
+Backend tooling, CI/CD quality gates and static analysis for safety-critical systems.
 
-**[Biprism](https://github.com/ajmedinaf/Biprism)** · Python\
-Preregistered research on what LLM internals reveal about answer reliability beyond their outputs.
+**Software Engineer Intern** · Indra, Air Traffic Management · *Jan – Jul 2026*\
+Automated pipeline checks with Java, Python, Jenkins and SonarQube.
 
-**[Pulse](https://github.com/ajmedinaf/Pulse)** · Rust\
-Cost, latency and capacity planning for company LLMs: hosted API or your own GPUs.
+## Education
 
-## Highlights
+**MSc in Artificial Intelligence** · Universidad Alfonso X el Sabio · *2026 – 2027, in progress*
 
-- **1st Prize, Cátedra INDRA Awards 2025–2026** for CodeGuardian ([official resolution](https://www.funiovi.org/empresas/noticias/-/asset_publisher/wBPvnuGZI84p/content/catedra-ind-8))
-- **Bachelor's thesis graded 10/10**, proposed for Matrícula de Honor ([grade record](https://medinafdzz.is-a.dev/docs/Acta-TFG-Alejandro-Medina.pdf))
-- [Technical reports](https://medinafdzz.is-a.dev/) on LLM code verification and interpretability
+**BSc in Computer Engineering** · University of Oviedo · *2021 – 2026*
+- Thesis graded 10/10, proposed for Matrícula de Honor ([grade record](https://medinafdzz.is-a.dev/docs/Acta-TFG-Alejandro-Medina.pdf))
+- 1st Prize, Cátedra INDRA Awards 2025–2026, for the thesis project CodeGuardian ([official resolution](https://www.funiovi.org/empresas/noticias/-/asset_publisher/wBPvnuGZI84p/content/catedra-ind-8))
+
+**Erasmus Exchange** · Università degli Studi di Salerno, Italy · *2024 – 2025*
 
 ## Stack
 
