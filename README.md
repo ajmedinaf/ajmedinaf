@@ -4,11 +4,13 @@ Software engineer at Indra | Building tools for LLM evaluation, inference benchm
 
 ## Selected projects
 
-- **[CodeGuardian](https://github.com/ajmedinaf/CodeGuardian):** In the Apache Commons Compress case, 3 of 4 compiling proposals failed existing tests; a separate isolated replay reported 4,132 tests and 0 failures for both baseline and candidate.
-- **[Biprism](https://github.com/ajmedinaf/Biprism):** MSc thesis in progress. A layer-17 readout on one model improved Brier score by +0.00968 on NQ-Open versus the strongest baseline (output plus question state); the result is predictive, not causal.
-- **[Pulse](https://github.com/ajmedinaf/Pulse):** Rust inference benchmark. In the CPU pilot, four clients delivered 1.27 req/s within the SLO versus 0.66 at eight. [Stable release v1.3.1](https://github.com/ajmedinaf/Pulse/releases/tag/v1.3.1)
+- **[CodeGuardian](https://github.com/ajmedinaf/CodeGuardian):** Finds security issues with deterministic rules and proposes patches you approve one diff at a time. In an Apache Commons Compress case study, 3 of 4 compiling AI proposals still failed existing tests.
+- **[Biprism](https://github.com/ajmedinaf/Biprism):** Tests whether a model's internal activations predict answer reliability beyond what its outputs show (MSc thesis in progress). On NQ-Open, a layer-17 readout on one model improved Brier score by +0.00968 over the strongest baseline. The result is predictive, not causal.
+- **[Pulse](https://github.com/ajmedinaf/Pulse):** Estimates cost, latency and GPU capacity for running LLMs in a company, hosted API versus your own GPUs, with a built-in load tester written in Rust. [Stable release v1.3.1](https://github.com/ajmedinaf/Pulse/releases/tag/v1.3.1)
 
 ## Recognition & links
+
+**Bachelor's thesis (CodeGuardian): 10/10, proposed for Matrícula de Honor.** [Grade record](https://medinafdzz.is-a.dev/docs/Acta-TFG-Alejandro-Medina.pdf)
 
 **First Prize, Cátedra INDRA Awards (2025–2026)** at the University of Oviedo for CodeGuardian. [Official resolution](https://www.funiovi.org/empresas/noticias/-/asset_publisher/wBPvnuGZI84p/content/catedra-ind-8)
 
