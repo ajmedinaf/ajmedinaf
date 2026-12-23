@@ -1,6 +1,6 @@
 # Alejandro Medina
 
-**Software Engineer at Indra** (Air Traffic Management) · MSc in AI, in progress · Spain
+**Software Engineer at Indra** (Air Traffic Management) · MSc in AI, in progress · Spain · Spanish (native), English (C2)
 
 I build tools that check whether AI systems and code can be trusted.
 
@@ -24,8 +24,8 @@ Automated pipeline checks with Java, Python, Jenkins and SonarQube.
 
 **Erasmus Exchange** · Università degli Studi di Salerno, Italy · *2024 – 2025*
 
-## Stack
+## Research
 
-Python · Java · C/C++ · Rust · PyTorch · Docker · GitHub Actions · Jenkins
-
-Spanish (native) · English (C2)
+- [Beyond Compilation: Empirical Failure Modes of Bounded LLM Code Patches Under Fail-Closed Verification](https://medinafdzz.is-a.dev/papers/beyond-compilation-llm-verification.html)
+- [Local-First, Credential-Free Verification: Isolating Coding Agents via Two-Process Execution](https://medinafdzz.is-a.dev/papers/local-first-credential-free-verification.html)
+- [Biprism: Internal-State Predictive Gains Across Three Preregistered Studies and Causal Interpretability Protocol](https://medinafdzz.is-a.dev/papers/biprism-causal-interpretability-protocol.html)
